@@ -37,7 +37,11 @@
       "options": {
         "targetName": "test"
       },
-      "exclude": ["apps/loan-platform-e2e/**/*"]
+      "exclude": [
+        "apps/loan-platform-e2e/**/*",
+        "underwriting-service-e2e/**/*",
+        "notifications-service-e2e/**/*"
+      ]
     }
   ]
 }

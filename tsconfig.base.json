@@ -14,7 +14,11 @@
     "skipLibCheck": true,
     "skipDefaultLibCheck": true,
     "baseUrl": ".",
-    "paths": {}
+    "paths": {
+      "@loan-platform/common": ["common/src/index.ts"],
+      "@loan-platform/domain": ["domain/src/index.ts"],
+      "@loan-platform/events": ["events/src/index.ts"]
+    }
   },
   "exclude": ["node_modules", "tmp"]
 }

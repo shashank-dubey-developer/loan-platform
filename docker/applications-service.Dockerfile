@@ -1,0 +1,10 @@
+FROM node:18-alpine
+WORKDIR /app
+COPY package*.json ./
+COPY nx.json ./
+COPY tsconfig*.json ./
+RUN npm ci
+COPY . .
+RUN npx nx build applications-service --prod
+EXPOSE 3000
+CMD ["node", "dist/apps/applications-service/main.js"]
